@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá, sou Matheus
 
-<!--
-**matheus0iarlei-git/matheus0iarlei-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Desenvolvimento de Sistemas, com foco atual em desenvolvimento web e backend.
 
-Here are some ideas to get you started:
+## Atualmente praticando
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- JavaScript
+- Firebase
+- Git e GitHub
+- SQL e Banco de Dados
+
+## Também estudando
+
+- Programação Orientada a Objetos
+- Segurança da Informação
+- Redes de Computadores
+- Sistemas Embarcados
+
+## Outros interesses
+
+- Gestão de Startups
+- Desenvolvimento de produtos
+- Empreendedorismo em tecnologia
+
