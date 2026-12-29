@@ -43,13 +43,19 @@ Estou à frente da **PISTAUR**, iniciativa em que trabalhamos na idealização, 
 
 🌐 **[Conheça a PISTAUR](https://pistaur.com.br/)**
 
-#### Projeto desenvolvido pela PISTAUR
+#### Projetos desenvolvidos pela PISTAUR
+
+**[NexoClínica — Gestão Escolar e Clínica](https://nexoclinica.pistaur.com.br/)**
+
+Sistema com painel de gestão que reúne informações das áreas escolar, clínica e clínica-escola. A interface apresenta indicadores, registros de alunos e pacientes, atendimentos e dados de desempenho financeiro.
+
+🌐 [Acessar NexoClínica](https://nexoclinica.pistaur.com.br/)
 
 **[AçaíLândia Garage — Ecossistema Digital](https://github.com/matheus0iarlei-git/acailandiaconceito)**
 
 Solução digital que reúne uma página de acesso aos principais canais da empresa e um cardápio digital para consulta dos produtos. O projeto inclui atalhos para pedidos online, reservas, avaliações e redes sociais.
 
-[**Acessar projeto online**](https://cardapio.pistaur.com.br/)
+🌐 [Acessar projeto online](https://cardapio.pistaur.com.br/)
 
 ### Projetos pessoais
 
