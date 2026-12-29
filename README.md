@@ -16,11 +16,11 @@ Construindo projetos, aprendendo na prática e transformando ideias em soluçõe
 
 ## Sobre mim
 
-Sou estudante de **Desenvolvimento de Sistemas**, com interesse em desenvolvimento web, backend e criação de produtos digitais.
+Sou estudante de **Desenvolvimento de Sistemas**, com interesse em desenvolvimento web, otimização de processos e criação de produtos digitais.
 
-Gosto de aprender construindo: desenvolvo projetos próprios, estudo novas tecnologias e participo de iniciativas práticas na **PISTAUR**.
+Gosto de enxergar problemas como oportunidades de aprendizado e criação. Busco entender desafios, explorar possibilidades e transformar ideias em soluções. Desenvolvo projetos próprios, estudo novas tecnologias e estou à frente da **PISTAUR**, uma iniciativa voltada ao desenvolvimento de soluções digitais.
 
-Atualmente, estou fortalecendo minha base em programação, banco de dados e desenvolvimento de aplicações.
+Atualmente, estou fortalecendo minha base em programação, desenvolvimento de aplicações e empreendedorismo, enquanto amplio minha visão sobre tecnologia e criação de startups.
 
 ## Tecnologias
 
@@ -31,8 +31,6 @@ Atualmente, estou fortalecendo minha base em programação, banco de dados e des
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=111111)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
@@ -41,31 +39,32 @@ Atualmente, estou fortalecendo minha base em programação, banco de dados e des
 
 ### PISTAUR · Projetos reais
 
-**[AçaíLândia Conceito — Cardápio Digital](https://github.com/matheus0iarlei-git/acailandiaconceito)**
+**[AçaíLândia Garage — Ecossistema Digital](https://github.com/matheus0iarlei-git/acailandiaconceito)**
 
-Cardápio digital desenvolvido para apresentar produtos de forma simples e acessível, com acesso por QR Code.
+Solução digital que reúne uma página de acesso aos principais canais da empresa e um cardápio digital para consulta dos produtos. O projeto inclui atalhos para pedidos online, reservas, avaliações e redes sociais.
 
-[Ver projeto online](https://cardapio.pistaur.com.br/)
+[**Acessar projeto online**](https://cardapio.pistaur.com.br/)
 
 ### Projetos pessoais
 
 **[OrçaFácil](https://github.com/matheus0iarlei-git/orgafacil-python)**
 
-Aplicação desktop em Python e Tkinter para organizar fornecedores, produtos e orçamentos, facilitando a comparação de propostas.
+Aplicação desktop desenvolvida com Python e Tkinter para organizar fornecedores, produtos e orçamentos, além de facilitar a comparação de propostas.
 
 **[Calculadora JS](https://github.com/matheus0iarlei-git/calculadora-js)**
 
-Projeto web desenvolvido com HTML, CSS e JavaScript para praticar lógica e interação com o usuário.
+Projeto web desenvolvido com HTML, CSS e JavaScript para praticar lógica de programação e interação com o usuário.
 
 ---
 
 ## Atualmente estudando
 
-- Desenvolvimento backend e integração com bancos de dados
-- JavaScript e desenvolvimento web
+- Fundamentos de programação e desenvolvimento de aplicações
+- Desenvolvimento web e backend
+- Banco de dados
 - Programação Orientada a Objetos
-- Segurança da Informação
-- Sistemas Embarcados
+- Empreendedorismo e criação de startups
+- Sistemas Embarcados e Segurança da Informação
 
 ---
 
