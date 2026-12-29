@@ -57,6 +57,18 @@ Solução digital que reúne uma página de acesso aos principais canais da empr
 
 🌐 [Acessar projeto online](https://cardapio.pistaur.com.br/)
 
+#### Outras demonstrações de projetos da PISTAUR
+
+A seguir, estão outras demonstrações de projetos e soluções digitais desenvolvidos pela equipe da PISTAUR para diferentes negócios. Os links permitem conhecer algumas das aplicações e experiências digitais criadas.
+
+- [AJ Bory](https://ajbory.pistaur.com.br)
+- [Danielle Jenniffer](https://daniellejenniffer.pistaur.com.br)
+- [Na Garagem](https://nagaragem.pistaur.com.br)
+- [Paola Vinhas](https://paolavinhas.pistaur.com.br)
+- [Nexo](https://nexo.pistaur.com.br)
+- [Garage Club](https://garageclub.pistaur.com.br)
+- [Nexo Clínica Escola](https://nexoclinicaescola.pistaur.com.br)
+
 ### Projetos pessoais
 
 **[OrçaFácil](https://github.com/matheus0iarlei-git/orgafacil-python)**
@@ -68,6 +80,7 @@ Aplicação desktop desenvolvida com Python e Tkinter para organizar fornecedore
 Projeto web desenvolvido com HTML, CSS e JavaScript para praticar lógica de programação e interação com o usuário.
 
 ---
+
 ---
 
 <div align="center">
