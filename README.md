@@ -8,7 +8,7 @@
 
 Construindo projetos, aprendendo na prática e transformando ideias em soluções digitais.
 
-[GitHub](https://github.com/matheus0iarlei-git) · [PISTAUR](https://pistaur.com.br)
+[GitHub](https://github.com/matheus0iarlei-git) · [PISTAUR](https://pistaur.com.br/)
 
 </div>
 
@@ -37,7 +37,13 @@ Atualmente, estou fortalecendo minha base em programação, desenvolvimento de a
 
 ## Projetos em destaque
 
-### PISTAUR · Projetos reais
+### PISTAUR — Iniciativa de soluções digitais
+
+Estou à frente da **PISTAUR**, iniciativa em que trabalhamos na idealização, organização e desenvolvimento de soluções digitais para negócios. A proposta é entender necessidades, explorar possibilidades e transformar ideias em projetos práticos.
+
+🌐 **[Conheça a PISTAUR](https://pistaur.com.br/)**
+
+#### Projeto desenvolvido pela PISTAUR
 
 **[AçaíLândia Garage — Ecossistema Digital](https://github.com/matheus0iarlei-git/acailandiaconceito)**
 
