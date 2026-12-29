@@ -8,7 +8,7 @@
 
 Construindo projetos, aprendendo na prática e transformando ideias em soluções digitais.
 
-[GitHub](https://github.com/matheus0iarlei-git) · [PISTAUR](https://pistaur.com.br/)
+[GitHub](https://github.com/matheus0iarlei-git) · [LinkedIn](https://www.linkedin.com/in/matheus-iarlei-2b22b3457/) · [PISTAUR](https://pistaur.com.br/)
 
 </div>
 
