@@ -47,9 +47,9 @@ Estou à frente da **PISTAUR**, iniciativa em que trabalhamos na idealização, 
 
 **[NexoClínica — Gestão Escolar e Clínica](https://nexoclinica.pistaur.com.br/)**
 
-Sistema com painel de gestão que reúne informações das áreas escolar, clínica e clínica-escola. A interface apresenta indicadores, registros de alunos e pacientes, atendimentos e dados de desempenho financeiro.
+Sistema de gestão que reúne, em um único painel, áreas escolar, clínica e clínica-escola. A interface apresenta indicadores gerais, informações de alunos e pacientes, atendimentos e acompanhamento financeiro.
 
-🌐 [Acessar NexoClínica](https://nexoclinica.pistaur.com.br/)
+🌐 **[Acessar NexoClínica](https://nexoclinica.pistaur.com.br/)**
 
 **[AçaíLândia Garage — Ecossistema Digital](https://github.com/matheus0iarlei-git/acailandiaconceito)**
 
