@@ -68,16 +68,6 @@ Aplicação desktop desenvolvida com Python e Tkinter para organizar fornecedore
 Projeto web desenvolvido com HTML, CSS e JavaScript para praticar lógica de programação e interação com o usuário.
 
 ---
-
-## Atualmente estudando
-
-- Fundamentos de programação e desenvolvimento de aplicações
-- Desenvolvimento web e backend
-- Banco de dados
-- Programação Orientada a Objetos
-- Empreendedorismo e criação de startups
-- Sistemas Embarcados e Segurança da Informação
-
 ---
 
 <div align="center">
